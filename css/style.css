@@ -39,3 +39,9 @@ body {
     object-fit: cover;
 
 }
+
+
+h2 {
+    padding: 10px 0px 20px;
+    align-items: center;
+}
